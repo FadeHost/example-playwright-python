@@ -24,8 +24,8 @@ requirements.txt   Python packages (Playwright is pinned here)
 3. On the app's **Settings** tab, under **Builds**, choose **Dockerfile in the repository**, then press **Build now**.
 4. When the build is done, press **Redeploy** if the app is not running yet. The console prints `Chromium ... started` and then one line per check.
 
-Every push to the branch builds a new image, and the app keeps running the
-previous one until a build succeeds.
+Turn on **Auto-deploy on push** for the app and every push builds a new image.
+The app keeps running the previous image until a build succeeds.
 
 ## Settings
 
