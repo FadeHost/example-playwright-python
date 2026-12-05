@@ -39,6 +39,7 @@ previous one until a build succeeds.
 - Add your own packages to `requirements.txt` (discord.py, python-telegram-bot and so on) and replace `check()` in `main.py`, or copy the `Dockerfile` into your project and change the last line to start your bot.
 - Launch Chromium with `--no-sandbox` and `--disable-dev-shm-usage`, as `main.py` does. The app container is sandboxed already, and its `/dev/shm` is small.
 - Start the browser once and open a new context for each job. Starting Chromium for every command is slower and uses more memory.
+- If your bot opens addresses that its users send, check them first: allow only `http` and `https`, and refuse addresses that point at private or local networks.
 - The app runs as an unprivileged user with a read only root filesystem. Keep files you need under `/data`, and temporary files under `/tmp`.
 
 ## Running it locally
